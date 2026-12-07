@@ -1,6 +1,7 @@
 <div align="center">
 
-# I'm ve1gos 👋
+# I'm ve1gos 👋<img width="872" height="136" alt="download" src="https://github.com/user-attachments/assets/00ca72e0-fcbb-4cc5-94ee-146543a5a8c5" />
+
 
 ---
 
@@ -22,7 +23,7 @@ Currently building my foundation and exploring what's possible with Python.
 ---
 
 
-![demo](https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmNxZTl4aGV4bHo3Y2RkdXRuY253N3c2MWNzZzQ5YnhxNmd4cWlzMCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/26tn33aiTi1jkl6H6/giphy.gif)
+![demo](![Uploading download.gif…]())
 
 
 </div>
